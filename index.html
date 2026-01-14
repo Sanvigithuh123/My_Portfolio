@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> 👩‍💻  |  About Sanvi </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&display=swap" rel="stylesheet">
+
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+      (function(){
+          emailjs.init({
+            publicKey: "vpp0gwvggqU2KSRaW",
+          });
+      })();
+    </script>
+    <script src="portfolio.js"></script>
+    <style>
+      body {
+        background: #232526; 
+        background: -webkit-linear-gradient(to right, #414345, #232526);  
+        background: linear-gradient(to right, #414345, #232526); 
+        font-family: 'Poppins', sans-serif;
+        
+        color: white;
+      }
+
+      .header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        height: 55px;
+        background: -webkit-linear-gradient(to right, #434343, #000000);  
+        background: linear-gradient(to right, #434343, #000000); 
+
+        top: 0;
+        left: 0;
+        right: 0;
+        position: fixed;
+        z-index: 1000;
+      }
+
+      .left-section {
+        display: flex;
+        align-items: center;
+        padding-left: 80px;
+        font-size: 40px;
+        font-family: Mr Dafoe;
+      }
+      .right-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-right: 20px;
+      }
+      .navbar-items {
+        background: transparent;
+        border: none;
+        font-size: 20px;
+        margin-right: 30px;
+        transition: text-shadow 0.15s;
+        color: #FFF;
+        font-family: 'Poppins', sans-serif;
+        letter-spacing: 0.8px;
+        text-decoration: none;
+      }
+      .navbar-items:hover {
+        cursor: pointer;
+        color: #FFD77A;
+        text-shadow:
+          0 0 6px rgba(255, 215, 122, 1),
+          0 0 14px rgba(255, 215, 122, 0.9),
+          0 0 26px rgba(255, 215, 122, 0.7);
+      }
+
+      .intro {
+        padding-top: 200px;
+        padding-left: 100px;
+        position: relative;
+        z-index: 2;
+      }
+      .name {
+        font-size: 90px;
+        font-weight: 700;
+        background: linear-gradient(90deg, #E6C27A, #F2D6C9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        letter-spacing: 1.5px;
+        text-shadow: 0 4px 20px rgba(242, 183, 6, 0.5);
+        transition: font-size 1s;
+        margin-top: 10px;
+      }
+      .name:hover {
+        font-size: 100px;
+        text-shadow: 0 4px 20px rgba(231, 201, 112, 0.758);
+        background: linear-gradient(90deg, #E6C27A, #F2D6C9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .line1 {
+        font-size: 20px;
+        padding-left: 10px;
+        padding-bottom: 20px;
+      }
+      .line3 {
+        margin-bottom: 20px;
+        margin-top: 30px;
+        font-size: 25px;
+        color: #B0B0B0;
+        letter-spacing: 1px;
+        padding-left: 5px;
+        font-family: 'Poppins', sans-serif;
+        border-right: 2px solid #B0B0B0;
+       width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        animation:
+              typing 2.5s steps(24) ,
+              cursor .4s step-end infinite alternate;
+      }
+      @keyframes cursor {
+        50% {border-color: transparent}
+      }
+      @keyframes typing {
+        from {width: 0}
+      }
+      .line3-cont {
+        display: inline-block;
+      }
+
+      .grid {
+        display: grid;
+
+        row-gap: 100px;
+        margin-top: 30px;
+      }
+      .intro-grid {
+        background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("pfp5.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin-bottom: 0;
+        min-height: 100vh;
+        background-position: center 20%;
+      }
+      .intro2-grid {
+        margin-top: 0;
+        margin-bottom: 0;
+        
+      }
+      .about-me {
+        display: block;
+        height: 45px;
+        width: 180px;
+        border-radius: 50px;
+        margin-bottom: 50px;
+        margin-top: 70px;
+        border: none;
+        font-size: 16px;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #F2D6C9, #E6C27A);
+        color: #1a1a1a;
+        box-shadow: 0 8px 25px rgba(230, 194, 122, 0.35);
+        transition: all 0.4s ease;
+      }
+      .about-me1 {
+        text-decoration: none;
+        color: black;
+      }
+      .about-me:hover {
+        cursor: pointer;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 12px 35px rgba(230, 194, 122, 0.6);
+        background: linear-gradient(135deg, #E6C27A, #F2D6C9);
+      }
+
+      .social-icons {
+        display: flex;
+        gap: 18px;
+        margin-top: 60px;
+        align-items: center;
+      }
+      .social-btn {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+       
+        backdrop-filter: blur(10px);
+
+        box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        transition: all 0.35s ease;
+        margin-bottom: 30px;
+      }
+      .social-btn img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .insta-icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+      }
+      .social-btn:hover {
+        transform: translateY(-4px) scale(1.1);
+        background: linear-gradient(135deg, #090704, #080402);
+        box-shadow: 0 12px 30px rgba(230, 194, 122, 0.6);
+      }
+
+
+
+      .intro-heading {
+        text-align: center;
+        background: linear-gradient(90deg, #E6C27A, #F2D6C9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+        text-shadow: 0 4px 20px rgba(242, 183, 6, 0.5);
+        font-weight: bold;
+        font-size: 80px;
+      }
+      .intro-para {
+        font-size: 30px;
+        text-align: center;
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+
+      .picture2 {
+        margin: 0 auto;
+        display: block;
+        width: 300px;
+        height: 300px;
+        border-radius: 600px;
+        transition: all 1s ease;
+        box-shadow: 0 4px 20px rgba(242, 183, 6, 0.5);
+         animation: float 3s ease-in-out infinite;
+      }
+      @keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+      .picture2:hover{
+        width: 350px;
+        height: 350px;
+        border-radius: 700px;
+        box-shadow: 0 4px 20px rgb(252, 222, 132);
+      }
+
+      .button-container {
+        display: flex;
+        justify-content: center;
+      }
+      .contact-button, .send {
+        width: 150px;
+        height: 50px;
+        font-size: 20px;
+        border: none;
+        border-radius: 75px;
+        background: linear-gradient(135deg, #F2D6C9, #E6C27A);
+        color: #1a1a1a;
+        box-shadow: 0 8px 25px rgba(230, 194, 122, 0.35);
+        transition: all 0.4s ease;
+        text-decoration: none;
+      }
+      .contact-button:hover, .send:hover {
+        cursor: pointer;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(230, 194, 122, 0.6);
+  background: linear-gradient(135deg, #E6C27A, #F2D6C9);
+      }
+
+      .project-heading {
+        text-align: center;
+        background: linear-gradient(90deg, #E6C27A, #F2D6C9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: 0 4px 20px rgba(242, 183, 6, 0.5);
+        font-weight: bold;
+        font-size: 80px;
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background-color: hsl(0, 0%, 16%);
+        margin-bottom: 40px;
+        border-radius: 20px;
+        box-shadow: 10px 10px 10px hsl(217, 24%, 11%);
+        margin-left: 50px;
+        margin-right: 50px;
+        transition: all 0.4s ease;
+        
+  backdrop-filter: blur(10px);
+  background: rgba(42,42,42,0.85);
+  border: 1px solid rgba(255, 215, 122, 0.25);
+
+
+      }
+      .projects-grid:hover {
+       background-color: hsl(225, 8%, 20%); 
+       box-shadow: 0 0 20px hsl(50, 100%, 71%);
+       transform: scale(1.04);
+      }
+      .carpark-pic {
+        width: 500px;
+      }
+      .first-column {
+        margin-left: 50px;
+        margin-right: 0;
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+      .second-column {
+        margin-left: 0;
+        margin-right: 40px;
+        flex-direction: column;
+        align-items: center;
+      }
+      .project-header {
+        text-align: center;
+        font-size: 40px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        text-shadow: 0 0 10px hsl(51, 81%, 57%);
+        margin-bottom: 40px;
+      }
+      .info1 {
+        text-align: center;
+      }
+      .link {
+        display: inline-block;
+        margin-top: 30px;
+        text-align: center;
+        color: hsl(51, 49%, 74%);
+        font-weight: bold;
+        text-decoration: underline;
+        position: relative;
+        z-index: 10;
+        margin-right: 30px;
+      }
+      .link2 {
+        display: inline-block;
+        margin-top: 30px;
+        text-align: center;
+        color: hsl(51, 49%, 74%);
+        font-weight: bold;
+        text-decoration: underline;
+        position: relative;
+        z-index: 10;
+
+      }
+      .links-wrap {
+        text-align: center;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 30px;
+        height: 250px;
+        margin-bottom: 150px;
+        margin-right: 50px;
+        margin-left: 50px;
+      }
+      .skill-heading {
+        text-align: center;
+        font-weight: bold;
+        font-size: 80px;
+        background: linear-gradient(90deg, #E6C27A, #F2D6C9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: 0 4px 20px rgba(242, 183, 6, 0.5);
+      }
+      .skill2, .skill3, .skill1 {
+        text-align: center;
+        font-size: 30px;
+        border: none;
+        background-color: #2A2A2A; 
+        border-radius: 20px;
+        box-shadow: 10px 10px 10px hsl(217, 24%, 11%);
+        transition: all 0.4s ease;
+      }
+      .skill2:hover, .skill3:hover, .skill1:hover {
+        transform: scale(1.04);
+        background-color: hsl(225, 8%, 20%);
+        box-shadow: 0 0 20px hsl(50, 100%, 71%);
+      }
+
+      .heading1, .heading2 {
+        font-size: 40px;
+        text-shadow: 0 0 10px hsl(51, 81%, 57%);
+        margin-top: 20px;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      .contact-heading {
+        text-align: center;
+        font-weight: bold;
+        font-size: 80px;
+        background: linear-gradient(90deg, #E6C27A, #F2D6C9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: 0 4px 20px rgba(242, 183, 6, 0.5);
+      }
+      .contact-column1 {
+        padding-left: 80px;
+        font-size: 30px;
+        border-radius: 20px;
+      }
+      .contact-column2 {
+        padding-left: 90px;
+        margin-top: 0;
+        border: 2px solid hsl(44, 17%, 48%);
+        border-radius: 20px;
+        box-shadow: 0 0 10px hsl(217, 24%, 11%);
+        margin-right: 20px;
+        background-color: hsl(36, 7%, 14%);
+      }
+      .contact-line1 {
+        color: hsl(44, 42%, 62%);
+      }
+      .contact-line2 {
+        font-size: 20px;
+      }
+      .first-name, .last-name, .email, .message {
+        display: inline-block;
+        margin-right: 70px;
+        font-size: 30px;
+        margin-bottom: 10px;
+        margin-top: 10px;
+      }
+      .name-box, .email-box, .subject-box {
+        width: 550px;
+        height: 50px;
+        background-color: transparent;
+        border: solid;
+        border-color: white;
+        border-width: 1px;
+        color: white;
+        font-size: 20px;
+        margin-bottom: 10px;
+        border-radius: 10px;
+        background: -webkit-linear-gradient(to right ,#000000, #434343 );  
+        background: linear-gradient(to right ,#000000, #434343); 
+      }
+      .message-box {
+        width: 550px;
+        height: 140px;
+        background-color: transparent;
+        border: solid;
+        border-color: white;
+        border-width: 1px;
+        color: white;
+        font-size: 20px;
+        border-radius: 10px;
+        background: -webkit-linear-gradient(to right ,#000000, #434343 );  
+        background: linear-gradient(to right ,#000000, #434343);  
+      }
+     
+      .contact-page {
+        align-items: center;
+      }
+
+      .phone-no {
+        display: inline-block;
+        color: blue;
+      }
+      .phone-no-icon {
+        width: 50px;
+        border-radius: 100px;
+        display: inline-block;
+      }
+      .mail-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 100px;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 25px;
+      }
+
+      .footer-line {
+        text-align: center;
+        padding-top: 20px;
+      }
+      .footer {
+        background-color: hsl(36, 7%, 14%);
+        padding-bottom: 5px;
+      } 
+
+      .contact-line {
+        margin-bottom: 50px;
+        font-size: 30px;
+        font-weight: bold;
+        margin-left: 160px;
+        text-shadow: 0 0 20px hsl(50, 100%, 71%);
+        
+      }
+      .send {
+        width: 555px;
+        height: 50px;
+        font-size: 20px;
+        border: none;
+        border-radius: 15px;
+        background: linear-gradient(135deg, #F2D6C9, #E6C27A);
+        color: #1a1a1a;
+        box-shadow: 0 8px 25px rgba(230, 194, 122, 0.35);
+        transition: all 0.4s ease;
+        margin-bottom: 10px; 
+        margin-top: 15px;
+        
+      }
+      .send:hover {
+        cursor: pointer;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 2px 10px rgba(230, 194, 122, 0.6);
+        background: linear-gradient(100deg, #E6C27A, #F2D6C9);
+      }
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+      }
+      section {
+        border-bottom: 1px solid rgba(230, 194, 122, 0.4);
+        box-shadow: 0 10px 25px rgba(230, 194, 122, 0.15);
+        padding-bottom: 80px;
+        margin-bottom: 80px;
+        scroll-margin-top: 80px;
+      }
+    
+    
+       html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+
+      .line-wrap {
+        justify-content: center;
+      }
+
+      @media (max-width: 420px) {
+
+  * {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    align-items: center;
+  }
+
+  .left-section {
+    padding: 0;
+    font-size: clamp(22px, 6vw, 26px);
+    text-align: center;
+  }
+
+  .right-section {
+    margin: 8px 0 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .navbar-items {
+    font-size: clamp(11px, 3.5vw, 13px);
+    margin: 6px 10px;
+    white-space: nowrap;
+  }
+
+  .intro {
+    padding: 130px 16px 0;
+    text-align: center;
+  }
+
+  .name {
+    font-size: clamp(34px, 9vw, 44px);
+    margin-bottom: 10px;
+  }
+
+  .name:hover {
+    font-size: clamp(34px, 9vw, 44px); 
+  }
+
+  .line1 {
+    font-size: clamp(16px, 5.5vw, 25px);
+    margin-bottom: 10px;
+    margin-top: 30px;
+  }
+
+  .line3 {
+    font-size: clamp(16px, 5vw, 22px);
+    margin: 30px 0 180px;
+    padding: 0;
+  
+  width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        animation:
+              typing 2.5s steps(24) ,
+              cursor .4s step-end infinite alternate;
+      }
+      @keyframes cursor {
+        50% {border-color: transparent}
+      }
+      @keyframes typing {
+        from {width: 0}
+      }
+      .line3-cont {
+        display: inline-block;
+      }
+      
+    
+
+  .about-me {
+    margin: 100px 120px auto;
+    width: 150px;
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .social-icons {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .social-btn {
+    width: 42px;
+    height: 42px;
+    margin-top: 50px;
+  }
+
+  .social-btn img {
+    width: 20px;
+    height: 20px;
+  }
+
+
+  .intro-heading {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+
+  .intro-para {
+    font-size: clamp(14px, 4.5vw, 16px);
+    padding: 0 14px;
+  }
+
+  .picture2 {
+    width: 200px;
+    height: 200px;
+  }
+
+  .picture2:hover {
+    width: 200px;
+    height: 200px;
+  }
+
+
+  .project-heading {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    margin: 0 auto 25px;
+    width: 95%;
+    box-shadow: 0 0 10px hsl(50, 100%, 71%);
+  }
+
+  .first-column, .second-column {
+    margin: 0;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .carpark-pic {
+    width: 300px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .project-header {
+    font-size: clamp(18px, 6vw, 24px);
+  }
+
+  .info1 {
+    font-size: clamp(14px, 4.5vw, 15px);
+  }
+
+
+  .skill-heading {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    margin: 0;
+    padding: 0 14px;
+    row-gap: 16px;
+    height: auto;
+  }
+
+  .skill1, .skill2, .skill3 {
+    font-size: clamp(14px, 4.5vw, 16px);
+    padding: 20px 14px;
+    box-shadow: 0 0 10px hsl(50, 100%, 71%);
+    min-height: 150px;
+  }
+
+  .heading1,
+  .heading2 {
+    font-size: clamp(18px, 6vw, 22px);
+    margin-bottom: 10px;
+  }
+
+
+  .contact-heading {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-column1,
+  .contact-column2 {
+    padding: 14px;
+    margin: 0;
+  }
+
+  .contact-line {
+    margin: 0 0 20px;
+    font-size: clamp(18px, 6vw, 22px);
+    text-align: center;
+  }
+
+  .contact-item {
+    font-size: clamp(14px, 4.5vw, 16px);
+  }
+
+  .contact-form {
+    width: auto;
+  }
+
+  .name-box,
+  .email-box,
+  .subject-box,
+  .message-box, .send {
+    width: 100%;
+    font-size: clamp(13px, 4vw, 14px);
+  }
+
+  /*.send {
+    margin: 20px auto 0;
+    align-self: center;
+    width: 130px;
+    height: 42px;
+    font-size: clamp(14px, 4.5vw, 16px);
+  }*/
+
+  .footer-line {
+    font-size: clamp(11px, 3.5vw, 13px);
+    padding: 10px;
+  }
+
+      }
+
+ 
+@media (max-width: 1024px) {
+
+
+  body {
+    overflow-x: hidden;
+  }
+
+  section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+
+  .left-section {
+    padding-left: 20px;
+    font-size: clamp(26px, 4vw, 36px);
+  }
+
+  .navbar-items {
+    font-size: clamp(14px, 2.5vw, 18px);
+    margin-right: 16px;
+  }
+
+  .intro {
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .name {
+    font-size: clamp(42px, 7vw, 72px);
+  }
+
+  .name:hover {
+    font-size: clamp(42px, 7vw, 72px);
+  }
+
+  .line1 {
+    font-size: clamp(16px, 3vw, 20px);
+  }
+
+  .line3 {
+    font-size: clamp(18px, 3.5vw, 24px);
+    width: auto;
+    width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        animation:
+              typing 2.5s steps(24) ,
+              cursor .4s step-end infinite alternate;
+      }
+      @keyframes cursor {
+        50% {border-color: transparent}
+      }
+      @keyframes typing {
+        from {width: 0}
+      }
+      .line3-cont {
+        display: inline-block;
+      }
+  
+
+  .about-me {
+    margin: 40px auto;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .carpark-pic {
+    width: 400px;
+  }
+  .intro-heading,
+  .project-heading,
+  .skill-heading,
+  .contact-heading {
+    font-size: clamp(42px, 6vw, 64px);
+  }
+
+  .intro-para {
+    font-size: clamp(16px, 3vw, 22px);
+    padding: 0 12px;
+  }
+
+  
+  .projects-grid {
+    grid-template-columns: 1fr;
+    margin: 0 auto 30px;
+    width: 95%;
+  }
+
+  .first-column,
+  .second-column {
+    margin: 0;
+    padding: 16px;
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    height: auto;
+    margin: auto 16px 80px;
+    row-gap: 20px;
+  }
+  .skill1, .skill2, .skill3 {
+    min-height: 200px;
+    padding: 20px 15px;
+  }
+
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-column1,
+  .contact-column2 {
+    padding: 16px;
+    margin: 0;
+  }
+
+  .name-box,
+  .email-box,
+  .subject-box,
+  .message-box {
+    width: 100%;
+  }
+
+  .send {
+    margin: 20px auto 0;
+    align-self: center;
+  }
+
+}
+
+.link-contact {
+  color: hsl(44, 42%, 62%);
+}
+
+
+
+    </style>
+    
+  </head>
+  <body>
+    <div class="grid">
+      <div class="header">
+       <div class="left-section">
+         Sanvi
+       </div>
+       <div class="right-section">
+        <nav class="navbar">
+         <a class="navbar-items" href="#home">Home</a>
+         <a class="navbar-items" href="#about">About</a>
+         <a class="navbar-items" href="#projects">Projects</a>
+         <a class="navbar-items" href="#skills">Skills</a>
+         <a class="navbar-items" href="#contact">Contact</a>
+        </nav>
+         
+       </div>
+      </div>
+      <section id="home">
+        <div class="intro-grid">
+          <div class="intro">
+            <div class="line1">Hi there👋, I am</div>
+            <div><span class="name">Sanvi Mukherjee</span></div>
+            <div class="line3-cont"><p class="line3">an Undergraduate Student</p></div>
+            <button class="about-me"><a class="about-me1" href="#about">About Me</a></button>
+            <div class="social-icons">
+            <a href="https://www.linkedin.com/in/sanvi-mukherjee-089471358/" id="btn1" class="social-btn" target="_blank">
+              <img class="linkedin-icon" src="liicon.png">
+            </a> 
+            <a href="https://github.com/Sanvigithuh123" class="social-btn" id="btn2" target="_blank">
+              <img class="git-icon" src="gitlog.png">
+            </a>
+            <a href="https://www.instagram.com/san_vi107/" id="btn3" class="social-btn" target="_blank">
+              <img class="insta-icon" src="instaaa.png">
+            </a>
+            <a href="mailto:sanvimukherjee07@gmail.com" id="btn4" class="social-btn" target="_blank">
+              <img class="mail2-icon" src="maillog.png">
+            </a>
+            </div>
+          </div>
+        </div>
+      </section>  
+      <section id="about">
+        <div class="intro2-grid">
+          <p class="intro-heading">About Me</p>
+          <img class="picture2" src="pic2.jpg">
+          <p class="intro-para">
+            Hi, I’m Sanvi Mukherjee, a B.Tech Computer Science and Engineering student at UPES Dehradun. I have a strong passion for technology and enjoy exploring how innovative ideas and computing solutions can address real-world challenges. I’m particularly interested in learning how software, logic, and creativity come together to build impactful applications. Always curious and motivated, I continuously strive to learn, grow, and enhance my skills while building meaningful projects in the tech space.
+          </p>
+          <div class="button-container">
+          <button class="contact-button"><a class="contact-button" href="#contact">Lets's Talk</a></button>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="my-projects">
+          <p class="project-heading">
+            My Projects
+          </p>
+          <div class="projects-grid">
+            <div class="first-column">
+            <img class="carpark-pic" src="parkimg.png">
+            </div>
+            <div class="second-column">
+              <p class="project-header">Parking Lot Management System</p>
+              <p class="info1">It manages vehicle entry, exit, and parking space availability using logical structures. It helps automate record-keeping, fee calculation, and efficient space utilization.</p>
+              <div class="links-wrap">
+                <a class="link" href="https://github.com/Sanvigithuh123/C_Project" target="_blank">Live Code</a>
+              </div>
+              
+            </div>
+          </div>
+          <div class="projects-grid">
+            <div class="first-column">
+            <img class="carpark-pic" src="ytinterface.png">
+            </div>
+            <div class="second-column">
+              <p class="project-header">Youtube Interface</p>
+              <p class="info1">It is a YouTube homepage clone built using HTML and CSS that replicates the layout and design of the YouTube interface. It focuses on front-end structure, styling, and responsive UI components like the header, sidebar, and video grid.</p>
+              <div class="links-wrap">
+                <a class="link" href="https://github.com/Sanvigithuh123/HTML-CSS-JS-PROJECTS" target="_blank">Live Code</a>
+                
+              </div>
+              
+            </div>
+          </div>
+          <div class="projects-grid">
+            <div class="first-column">
+            <img class="carpark-pic" src="countimg.png">
+            </div>
+            <div class="second-column">
+              <p class="project-header">Counter Program</p>
+              <p class="info1">This counter program allows the user to increase, decrease, or reset a numeric value by clicking buttons.</p>
+              <div class="links-wrap">
+                <a class="link" href="https://github.com/Sanvigithuh123/HTML-CSS-JS-PROJECTS/blob/main/Counter-prog.html" target="_blank">Live Code</a>
+                <a class="link2" href="https://stellar-jalebi-b349fe.netlify.app/" target="_blank">Demo</a>
+              </div>
+             </div>
+              
+          </div>
+          <div class="projects-grid">
+            <div class="first-column">
+            <img class="carpark-pic" src="diceimg.png">
+            </div>
+            <div class="second-column">
+              <p class="project-header">Dice-Roller Program</p>
+              <p class="info1">A dice roller program allows users to select the number of dice and roll them to generate random values, simulating real dice rolls instantly.</p>
+              <div class="links-wrap">
+                <a class="link" href="https://github.com/Sanvigithuh123/HTML-CSS-JS-PROJECTS/blob/main/Dice-roller.html" target="_blank">Live Code</a>
+                <a class="link2" href="https://timely-gelato-e3ea28.netlify.app/" target="_blank">Demo</a>
+              </div>
+              
+            </div>
+          </div>
+          <div class="projects-grid">
+            <div class="first-column">
+            <img class="carpark-pic" src="tempconimg.png">
+            </div>
+            <div class="second-column">
+              <p class="project-header">Temperature-Conversion Program</p>
+              <p class="info1">A temperature conversion program converts values between Celsius and Fahrenheit accurately based on the user’s selected scale.</p>
+              <div class="links-wrap">
+                <a class="link" href="https://github.com/Sanvigithuh123/HTML-CSS-JS-PROJECTS/blob/main/Temp-Convert.html" target="_blank">Live Code</a>
+                <a class="link2" href="https://grand-kitsune-f4b660.netlify.app/" target="_blank">Demo</a>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="skill">
+          <p class="skill-heading">My Skills</p>
+          <div class="skills-grid">
+            <div class="skill1">
+              <div class="heading1">Technical Skills</div><br>
+              C language, JavaScript
+            </div>
+            <div class="skill2">
+              <div class="heading2">Front-End Skills</div><br>
+              HTML, CSS, JavaScript
+            </div>
+            <div class="skill3">
+              <div class="heading2">Tools</div><br>
+              VS Code, Vercel(basics), GitHub(basics)
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="contact-page">
+          <p class="contact-heading">Contact Me</p>
+          <div class="contact-grid">
+            <div class="contact-column1">
+              <p class="contact-line1">I'd like to hear from you!</p><br>
+              <p class="contact-line2">If you have any inquiries or just want to<br>say hi, please use the contact form!</p>
+              <br><br>
+              <div class="contact-item">
+              <img class="phone-no-icon" src="phone-icon.jpeg">
+              <a class="link-contact" href="tel:+918130966470" class="phone-no">+91 8130966470</a>
+              </div>
+              <div class="contact-item">
+              <img class="mail-icon" src="mail-icon2.jpeg">
+              <a class="link-contact" href="mailto:sanvimukherjee07@gmail.com">sanvimukherjee07@gmail.com</a>
+              </div>
+              <br><br>
+              <div class="social-icons">
+            <a href="https://www.linkedin.com/in/sanvi-mukherjee-089471358/" id="btn1" class="social-btn" target="_blank">
+              <img class="linkedin-icon" src="liicon.png">
+            </a> 
+            <a href="https://github.com/Sanvigithuh123" class="social-btn" target="_blank">
+              <img class="git-icon" src="gitlog.png">
+            </a>
+            <a href="https://www.instagram.com/san_vi107/" class="social-btn" target="_blank">
+              <img class="insta-icon" src="instaaa.png">
+            </a>
+            </div>
+            </div>
+            <div class="contact-column2">
+              <p class="contact-line">Get in Touch!</p>
+              <form class="contact-form" id="contact-form">
+                <input class="name-box" id="name" type="text" placeholder="Your name" required><br>
+                <input class="email-box" id="email" type="text" placeholder="Your email" required><br>
+                <input class="subject-box" id="subject" type="text" placeholder="Your subject" required><br>
+                <textarea class="message-box" id="message" rows="4" placeholder="Your message" required></textarea><br>
+                <button type="button" class="send" onclick="sendMail()">Send</button>
+              </form>  
+            </div>
+          </div>
+      </section>
+      </div>
+      
+    </div>
+    <footer class="footer">
+        <p class="footer-line">© 2026 Sanvi Mukherjee. All rights reserved.</p>
+      </footer>
+  </body>
+</html>
